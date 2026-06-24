@@ -1,0 +1,78 @@
+{
+  "basic": [
+    {
+      "query": "What is the ultimate goal of implementing DevSecOps lifecycle automation?",
+      "num_chunks": 3,
+      "avg_quality": 1.0,
+      "top_score": 1.0,
+      "sources": [
+        "DevsecOps.pdf (chunk 40)",
+        "DevsecOps.pdf (chunk 41)",
+        "DevsecOps.pdf (chunk 42)"
+      ]
+    },
+    {
+      "query": "How do we handle software supply chain vulnerabilities?",
+      "num_chunks": 3,
+      "avg_quality": 0.83,
+      "top_score": 1.0,
+      "sources": [
+        "DevsecOps.pdf (chunk 3)",
+        "DevsecOps.pdf (chunk 41)",
+        "DevsecOps.pdf (chunk 10)"
+      ]
+    },
+    {
+      "query": "What security tools should integrate into the pipeline?",
+      "num_chunks": 3,
+      "avg_quality": 1.0,
+      "top_score": 1.0,
+      "sources": [
+        "DevsecOps.pdf (chunk 6)",
+        "DevsecOps.pdf (chunk 41)",
+        "DevsecOps.pdf (chunk 40)"
+      ]
+    }
+  ],
+  "production": [
+    {
+      "query": "What is the ultimate goal of implementing DevSecOps lifecycle automation?",
+      "num_chunks": 3,
+      "avg_quality": 1.0,
+      "top_score": 1.0,
+      "sources": [
+        "DevsecOps.pdf (chunk 0)",
+        "DevsecOps.pdf (chunk 40)",
+        "DevsecOps.pdf (chunk 4)"
+      ]
+    },
+    {
+      "query": "How do we handle software supply chain vulnerabilities?",
+      "num_chunks": 3,
+      "avg_quality": 1.0,
+      "top_score": 1.0,
+      "sources": [
+        "DevsecOps.pdf (chunk 11)",
+        "DevsecOps.pdf (chunk 0)",
+        "DevsecOps.pdf (chunk 2)"
+      ]
+    },
+    {
+      "query": "What security tools should integrate into the pipeline?",
+      "num_chunks": 3,
+      "avg_quality": 1.0,
+      "top_score": 1.0,
+      "sources": [
+        "DevsecOps.pdf (chunk 40)",
+        "DevsecOps.pdf (chunk 6)",
+        "DevsecOps.pdf (chunk 7)"
+      ]
+    }
+  ],
+  "summary": {
+    "basic_avg_quality": 0.94,
+    "production_avg_quality": 1.0,
+    "improvement_percent": 5.9,
+    "num_tests": 3
+  }
+}

@@ -1,0 +1,7 @@
+openai
+sentence-transformers
+chromadb
+langchain
+streamlit
+flashrank
+python-dotenv
